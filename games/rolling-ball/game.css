@@ -1,0 +1,59 @@
+/* Rolling Ball 3D Styles */
+.rb-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px 12px;
+  gap: 8px;
+}
+
+.rb-stage-wrap {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 440px;
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  overflow: hidden;
+  background-color: #090C14;
+  position: relative;
+}
+
+.rb-stage-wrap canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+.rb-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 52px);
+  grid-template-rows: repeat(2, 46px);
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.rb-pad-btn {
+  border-radius: 12px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.rb-pad-btn:active {
+  background-color: var(--accent-primary);
+}
+
+.rb-up { grid-column: 2; grid-row: 1; }
+.rb-left { grid-column: 1; grid-row: 2; }
+.rb-down { grid-column: 2; grid-row: 2; }
+.rb-right { grid-column: 3; grid-row: 2; }

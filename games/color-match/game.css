@@ -1,0 +1,104 @@
+/* Color Match Styles */
+.cm-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px 16px;
+  gap: 14px;
+}
+
+.cm-toolbar {
+  display: flex;
+  gap: 8px;
+}
+
+.cm-diff-btn {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.cm-diff-btn.is-active {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #FFFFFF;
+}
+
+.cm-prompt-card {
+  width: 100%;
+  max-width: 360px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  padding: 24px 16px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.cm-rule {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.cm-word {
+  font-size: clamp(2rem, 10vw, 2.75rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  transition: transform 120ms ease;
+}
+
+.cm-combo {
+  margin-top: 8px;
+  font-size: var(--text-xs);
+  color: #FBBF24;
+  font-weight: 700;
+  min-height: 18px;
+}
+
+.cm-options {
+  width: 100%;
+  max-width: 360px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.cm-opt-btn {
+  min-height: 54px;
+  border-radius: 14px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 12px;
+  transition: transform 100ms ease, border-color 120ms ease;
+}
+
+.cm-opt-btn:active {
+  transform: scale(0.95);
+}
+
+.cm-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}

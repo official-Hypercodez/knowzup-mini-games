@@ -1,0 +1,33 @@
+/* Endless Runner Styles */
+.er-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px 12px;
+  gap: 8px;
+}
+
+.er-board-wrap {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.er-canvas {
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  background-color: #101522;
+  box-shadow: var(--shadow-md);
+  touch-action: none;
+}
+
+.er-hint {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}

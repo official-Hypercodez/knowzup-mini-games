@@ -1,0 +1,65 @@
+/* Lights Out Styles */
+.lo-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px 16px;
+  gap: 12px;
+}
+
+.lo-toolbar {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lo-select {
+  min-height: 40px;
+  padding: 0 10px;
+  border-radius: 10px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.lo-grid {
+  width: min(calc(100vw - 32px), calc(100dvh - 260px), 360px);
+  aspect-ratio: 1 / 1;
+  display: grid;
+  gap: 8px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  padding: 10px;
+  box-shadow: var(--shadow-md);
+}
+
+.lo-tile {
+  border-radius: 10px;
+  background-color: #1A202C;
+  border: 1px solid var(--border-subtle);
+  transition: background-color 160ms var(--ease-out), transform 110ms ease, border-color 160ms ease;
+  touch-action: manipulation;
+}
+
+.lo-tile:active {
+  transform: scale(0.93);
+}
+
+.lo-tile.is-on {
+  background-color: #4F7DF3;
+  border-color: #93C5FD;
+}
+
+.lo-tile.is-hint {
+  outline: 3px solid #F59E0B;
+  outline-offset: -3px;
+}

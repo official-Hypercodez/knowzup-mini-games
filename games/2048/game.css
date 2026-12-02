@@ -1,0 +1,76 @@
+/* 2048 Game Styles */
+.g2048-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px 16px;
+  gap: 12px;
+}
+
+.g2048-controls {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.g2048-hint {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.g2048-board {
+  width: min(calc(100vw - 28px), calc(100dvh - 230px), 380px);
+  aspect-ratio: 1 / 1;
+  background-color: #151922;
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  touch-action: none;
+  box-shadow: var(--shadow-md);
+}
+
+.g2048-cell {
+  border-radius: 10px;
+  background-color: #1D2330;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: clamp(1.1rem, 5.5vw, 1.75rem);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  transition: transform 110ms ease, background-color 110ms ease;
+}
+
+.g2048-cell.is-new {
+  animation: tile-pop 160ms var(--ease-out);
+}
+
+@keyframes tile-pop {
+  0% { transform: scale(0.75); }
+  70% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.g2048-v-2 { background-color: #252E42; color: #E2E8F0; }
+.g2048-v-4 { background-color: #2E3B56; color: #F8FAFC; }
+.g2048-v-8 { background-color: #3B5998; color: #FFFFFF; }
+.g2048-v-16 { background-color: #4F7DF3; color: #FFFFFF; }
+.g2048-v-32 { background-color: #6366F1; color: #FFFFFF; }
+.g2048-v-64 { background-color: #7C5CFA; color: #FFFFFF; }
+.g2048-v-128 { background-color: #0EA5E9; color: #FFFFFF; font-size: clamp(1rem, 4.8vw, 1.5rem); }
+.g2048-v-256 { background-color: #14B8A6; color: #0B0D12; font-size: clamp(1rem, 4.8vw, 1.5rem); }
+.g2048-v-512 { background-color: #22C55E; color: #0B0D12; font-size: clamp(1rem, 4.8vw, 1.5rem); }
+.g2048-v-1024 { background-color: #F59E0B; color: #0B0D12; font-size: clamp(0.9rem, 4.2vw, 1.25rem); }
+.g2048-v-2048 { background-color: #FBBF24; color: #0B0D12; font-size: clamp(0.9rem, 4.2vw, 1.25rem); }
+.g2048-v-high { background-color: #EC4899; color: #FFFFFF; font-size: clamp(0.85rem, 3.8vw, 1.15rem); }

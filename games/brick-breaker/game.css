@@ -1,0 +1,35 @@
+/* Brick Breaker Styles */
+.bb-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px 12px;
+  gap: 8px;
+}
+
+.bb-board-wrap {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb-canvas {
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  background-color: #10141D;
+  box-shadow: var(--shadow-md);
+  touch-action: none;
+}
+
+.bb-hint {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  text-align: center;
+  flex-shrink: 0;
+}

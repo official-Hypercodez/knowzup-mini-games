@@ -1,0 +1,39 @@
+/* Cube Runner 3D Styles */
+.cr-root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px 12px;
+  gap: 8px;
+}
+
+.cr-stage-wrap {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 440px;
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  overflow: hidden;
+  background-color: #090C14;
+  position: relative;
+}
+
+.cr-stage-wrap canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+.cr-controls {
+  width: 100%;
+  max-width: 340px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  flex-shrink: 0;
+}
