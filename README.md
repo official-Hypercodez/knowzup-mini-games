@@ -76,6 +76,10 @@ python -m http.server 8080
 Then open `http://localhost:8080` in Chrome DevTools mobile emulation (e.g., `360x800`) or on your phone over your local network.
 
 ---
+## Live demo
+[Knowzup-mini-games](https://official-hypercodez.github.io/knowzup-mini-games/)
+
+---
 
 ## Deploying to Static Hosting
 
